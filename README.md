@@ -1,44 +1,46 @@
-# vCard - Personal portfolio
+# Martín Villagra · Portfolio
 
-![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/vcard-personal-portfolio)
-![GitHub stars](https://img.shields.io/github/stars/codewithsadee/vcard-personal-portfolio?style=social)
-![GitHub forks](https://img.shields.io/github/forks/codewithsadee/vcard-personal-portfolio?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-[![YouTube Video Views](https://img.shields.io/youtube/views/SoxmIlgf2zM?style=social)](https://youtu.be/SoxmIlgf2zM)
+Mi portfolio: quién soy, el currículum, los proyectos de DAW con capturas reales y los apuntes que fui subiendo a [`daw2`](https://github.com/martinete14/daw2).
 
-vCard is a fully responsive personal portfolio website, responsive for all devices, built using HTML, CSS, and JavaScript.
+Lo uso para la entrega de **Despliegue de Aplicaciones Web** (2.º DAW, Ilerna): se clona desde acá y la sirve nginx en un Ubuntu Server dentro de VirtualBox, en `http://localhost/portfolio/`.
 
-## Demo
+![Captura del portfolio](docs/captura.jpg)
 
-![vCard Desktop Demo](./website-demo-image/desktop.png "Desktop Demo")
-![vCard Mobile Demo](./website-demo-image/mobile.png "Mobile Demo")
+## De dónde sale
 
-## Prerequisites
+Parte de la plantilla [vCard](https://github.com/codewithsadee/vcard-personal-portfolio) de codewithsadee (licencia MIT, que se mantiene en `LICENSE`). De vCard queda la estructura (barra lateral, pestañas, filtro de proyectos y modal) y casi todo el JavaScript. Lo demás es mío:
 
-Before you begin, ensure you have met the following requirements:
+- **La guía de estilos de `INTERFAZ/Tp2`:** navy `#12324a`, celeste `#74acdf` y sol `#f6b40e`; Lora para los títulos y Manrope para el texto, con la raya de sol debajo de cada título. Reemplazan al negro, el dorado y Poppins de la plantilla.
+- **El contenido:** el perfil, la formación y la experiencia salen de mi CV. Los proyectos son los míos (La Pulpería, Lothar Courses, la Tienda de Yerbas, Lothar Hub, SuperSearch, la guía de estilos, Noche de Presentaciones, el formulario del gimnasio y ExamenTickets), con capturas sacadas de cada repo y el link a su carpeta.
+- **Las secciones que cambié:** los testimonios de la plantilla pasan a ser "Notas de proyecto", con texto sacado de mis README (no hay opiniones inventadas); los logos de clientes pasan a ser "Herramientas"; el blog pasa a ser "Apuntes", con links a mis apuntes, memorias y guías de defensa.
+- **El JavaScript:** la navegación usa `data-nav-link` en vez del texto del botón (así puede haber tildes), el filtro está en castellano y el formulario de contacto abre el correo con el mensaje armado, porque no hay backend.
 
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
+## Sin depender de internet
 
-## Installing vCard
+Las fuentes (`assets/fonts`) y los íconos de Ionicons (`assets/vendor/ionicons`, solo los que se usan) están dentro del repo, así que nginx sirve todo desde la VM. Lo único externo es el mapa de la pestaña Contacto.
 
-To install **vCard**, follow these steps:
+## Estructura
 
-Linux and macOS:
-
-```bash
-sudo git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
+```
+index.html
+assets/
+  css/style.css      la hoja de vCard, con las variables de color y letra cambiadas
+  css/martin.css     mis estilos encima de la plantilla
+  css/fonts.css      @font-face de Lora y Manrope
+  js/script.js       el de vCard, adaptado
+  images/            avatar, proyectos/, apuntes/ y notas/
+  fonts/  vendor/
+docs/captura.jpg
 ```
 
-Windows:
+## Despliegue
+
+Con la guía de despliegue (nginx con una `location` por web en `/etc/nginx/webs/`), las tres primeras líneas son:
 
 ```bash
-git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
+NOMBRE=portfolio
+REPO=https://github.com/martinete14/martin-portfolio.git
+CARPETA=
 ```
 
-## Contact
-
-If you want to contact me you can reach me at [Twitter](https://www.x.com/codewithsadee_).
-
-## License
-
-MIT
+El `index.html` está en la raíz y todas las rutas son relativas (`./assets/...`), así que funciona dentro de `/portfolio/` sin tocar nada.

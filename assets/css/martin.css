@@ -1,0 +1,222 @@
+/*-----------------------------------*\
+  #martin.css
+  Capa propia sobre la plantilla vCard: tipografía editorial (Lora + Manrope),
+  la "regla de sol" de mi guía de estilos y los bloques nuevos
+  (notas de proyecto, herramientas, créditos).
+\*-----------------------------------*/
+
+/* ---------- títulos en Lora, como en la guía de estilos ---------- */
+
+.h2, .h3, .name, .modal-title, .project-title, .blog-item-title {
+  font-family: var(--ff-serif);
+  letter-spacing: -0.01em;
+}
+
+.h2.article-title { font-weight: 500; }
+.article-title em { font-style: italic; color: var(--sky); }
+
+.eyebrow {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--sky);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+/* la raya bajo los títulos es la "sun-rule": 4px de sol, sin degradado */
+.article-title::after { background: var(--sun); height: 4px; border-radius: 0; }
+
+.name { font-weight: 500; font-size: 22px; }
+.title { background: hsla(209, 61%, 66%, .16); color: var(--white-1); }
+
+/* ---------- sidebar ---------- */
+
+.avatar-box { background: var(--navy); overflow: hidden; }
+.avatar-box img { border-radius: inherit; }
+
+.contact-link { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+p.contact-link { color: var(--white-2); }
+
+.sidebar-sun {
+  display: none;
+  width: 50px;
+  height: 4px;
+  margin: 18px auto 0;
+  background: var(--sun);
+}
+
+/* ---------- sobre mí ---------- */
+
+.about-text strong { color: var(--white-1); font-weight: 700; }
+
+.about-deploy {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px 16px;
+  border: 1px solid hsla(209, 61%, 66%, .35);
+  border-left: 4px solid var(--sun);
+  border-radius: 10px;
+  background: hsla(209, 61%, 66%, .07);
+}
+
+.about-deploy ion-icon { flex-shrink: 0; margin-top: 3px; color: var(--sun); font-size: 20px; }
+
+.service-icon-box ion-icon {
+  display: block;
+  margin: auto;
+  color: var(--sun);
+  font-size: 40px;
+  --ionicon-stroke-width: 28px;
+}
+
+/* ---------- notas de proyecto (antes "testimonials") ---------- */
+
+.testimonials-caption {
+  margin: -10px 0 20px;
+  color: var(--light-gray-70);
+  font-size: var(--fs-7);
+}
+
+.testimonials-avatar-box img { border-radius: 14px; object-fit: cover; aspect-ratio: 1; }
+
+.note-date {
+  display: block;
+  margin: -2px 0 6px;
+  color: var(--sky);
+  font-size: var(--fs-8);
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.testimonials-text code, .modal-content code, .blog-text code {
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: hsla(209, 61%, 66%, .14);
+  color: var(--white-2);
+  font-size: .92em;
+}
+
+.modal-avatar-box img { border-radius: 14px; object-fit: cover; aspect-ratio: 1; }
+.modal-doc-icon { display: none; color: var(--sun); font-size: 34px; }
+.modal-content time { color: var(--sky); }
+
+/* ---------- herramientas (antes "clients") ---------- */
+
+.tools .clients-list { padding-top: 4px; }
+
+.tools .clients-item { min-width: auto; }
+
+.tool {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 1px solid var(--jet);
+  border-radius: 999px;
+  background: var(--border-gradient-onyx);
+  color: var(--light-gray);
+  font-size: var(--fs-6);
+  font-weight: 600;
+  white-space: nowrap;
+  transition: var(--transition-1);
+}
+
+.tool ion-icon { color: var(--sky); font-size: 18px; }
+.tool:hover { border-color: var(--sun); color: var(--white-1); }
+.tool:hover ion-icon { color: var(--sun); }
+
+/* ---------- currículum ---------- */
+
+.timeline-item.current .timeline-item-title::after {
+  content: "Ahora";
+  margin-left: 10px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--sun);
+  color: var(--navy);
+  font-family: var(--ff-poppins);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+.skills-item data { color: var(--sky); font-weight: 700; }
+.skill-progress-fill { background: linear-gradient(to right, var(--sky), var(--sun)); }
+
+/* ---------- proyectos y apuntes ---------- */
+
+.project-img img, .blog-banner-box img { object-fit: cover; object-position: top center; }
+.project-category { color: var(--light-gray-70); }
+.blog-category { color: var(--sky); }
+
+/* ---------- contacto ---------- */
+
+.form-note { margin: -10px 0 20px; color: var(--light-gray-70); font-size: var(--fs-7); }
+.mapbox figure { filter: grayscale(.4) contrast(1.05); }
+
+/* ---------- créditos ---------- */
+
+.credits {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 20px;
+  margin: 10px 0 40px;
+  padding: 16px 20px;
+  border-top: 4px solid var(--sun);
+  color: var(--light-gray-70);
+  font-size: var(--fs-8);
+}
+
+.credits a { color: var(--sky); text-decoration: underline; }
+
+/* ---------- pantallas grandes ---------- */
+
+@media (min-width: 580px) {
+  .name { font-size: 26px; }
+  .modal-doc-icon { display: block; }
+}
+
+@media (min-width: 1250px) {
+  .sidebar-sun { display: block; }
+  .name { white-space: normal; }
+}
+
+/* ---------- ajustes sobre la plantilla ---------- */
+
+/* en castellano los títulos no llevan mayúscula en cada palabra */
+.h1, .h2, .h3, .h4, .h5,
+.select-item button, .project-title, .form-btn { text-transform: none; }
+
+/* la barra de navegación, en navy translúcido en vez de gris */
+.navbar {
+  background: hsla(205, 58%, 14%, 0.82);
+  border-color: hsla(209, 61%, 66%, .22);
+}
+
+/* las herramientas se acomodan en varias filas en vez de desplazarse */
+.tools .clients-list {
+  flex-wrap: wrap;
+  overflow: visible;
+  gap: 10px;
+  margin: 0;
+  padding: 0 0 10px;
+  scroll-snap-type: none;
+}
+.tools .clients-item, .tools .clients-item:not(:last-child) { min-width: auto; margin: 0; }
+
+/* la plantilla pone los <a> en block; en los créditos van en línea */
+.credits span { display: inline; }
+.credits a { display: inline; }
+
+@media (min-width: 1250px) {
+  /* sin hueco vacío debajo de cada sección */
+  article { min-height: auto; }
+}
+.tools .clients-title { margin-block-end: 18px; }

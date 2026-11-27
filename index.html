@@ -1,58 +1,43 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>vCard - Personal Portfolio</title>
+  <meta name="theme-color" content="#12324a">
+  <meta name="description" content="Portfolio de Martín Villagra Tejerina: estudiante de Desarrollo de Aplicaciones Web con formación en diseño gráfico.">
+  <title>Martín Villagra · Portfolio</title>
 
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+  <link rel="icon" href="./assets/images/favicon.png" type="image/png">
 
-  <!--
-    - custom css link
-  -->
+  <!-- fuentes servidas desde el propio servidor (sin Google Fonts) -->
+  <link rel="stylesheet" href="./assets/css/fonts.css">
   <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/martin.css">
 </head>
 
 <body>
 
-  <!--
-    - #MAIN
-  -->
-
   <main>
 
-    <!--
-      - #SIDEBAR
-    -->
+    <!-- #SIDEBAR -->
 
     <aside class="sidebar" data-sidebar>
 
       <div class="sidebar-info">
 
         <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.png" alt="Richard hanrick" width="80">
+          <img src="./assets/images/avatar-mv.png" alt="Monograma MV de Martín Villagra" width="80">
         </figure>
 
         <div class="info-content">
-          <h1 class="name" title="Richard hanrick">Richard hanrick</h1>
+          <h1 class="name" title="Martín Villagra Tejerina">Martín Villagra</h1>
 
-          <p class="title">Web developer</p>
+          <p class="title">Desarrollo web · Diseño</p>
         </div>
 
         <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
+          <span>Ver contacto</span>
 
           <ion-icon name="chevron-down"></ion-icon>
         </button>
@@ -66,59 +51,43 @@
         <ul class="contacts-list">
 
           <li class="contact-item">
-
             <div class="icon-box">
               <ion-icon name="mail-outline"></ion-icon>
             </div>
-
             <div class="contact-info">
               <p class="contact-title">Email</p>
-
-              <a href="mailto:richard@example.com" class="contact-link">richard@example.com</a>
+              <a href="mailto:martinvillagra73@gmail.com" class="contact-link">martinvillagra73@gmail.com</a>
             </div>
-
           </li>
 
           <li class="contact-item">
-
             <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
+              <ion-icon name="logo-github"></ion-icon>
             </div>
-
             <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+12133522795" class="contact-link">+1 (213) 352-2795</a>
+              <p class="contact-title">GitHub</p>
+              <a href="https://github.com/martinete14" class="contact-link" target="_blank" rel="noopener">martinete14</a>
             </div>
-
           </li>
 
           <li class="contact-item">
-
             <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
+              <ion-icon name="school-outline"></ion-icon>
             </div>
-
             <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="1982-06-23">June 23, 1982</time>
+              <p class="contact-title">Formación</p>
+              <p class="contact-link">2.º DAW · Ilerna</p>
             </div>
-
           </li>
 
           <li class="contact-item">
-
             <div class="icon-box">
               <ion-icon name="location-outline"></ion-icon>
             </div>
-
             <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Sacramento, California, USA</address>
+              <p class="contact-title">Ubicación</p>
+              <address>Madrid, España</address>
             </div>
-
           </li>
 
         </ul>
@@ -126,177 +95,134 @@
         <div class="separator"></div>
 
         <ul class="social-list">
-
           <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-facebook"></ion-icon>
+            <a href="https://github.com/martinete14" class="social-link" target="_blank" rel="noopener" aria-label="GitHub">
+              <ion-icon name="logo-github"></ion-icon>
             </a>
           </li>
-
           <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-twitter"></ion-icon>
+            <a href="mailto:martinvillagra73@gmail.com" class="social-link" aria-label="Email">
+              <ion-icon name="mail-outline"></ion-icon>
             </a>
           </li>
-
-          <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
-            </a>
-          </li>
-
         </ul>
+
+        <span class="sidebar-sun" aria-hidden="true"></span>
 
       </div>
 
     </aside>
 
 
-
-
-
-    <!--
-      - #main-content
-    -->
+    <!-- #main-content -->
 
     <div class="main-content">
 
-      <!--
-        - #NAVBAR
-      -->
+      <!-- #NAVBAR -->
 
       <nav class="navbar">
-
         <ul class="navbar-list">
-
           <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
+            <button class="navbar-link  active" data-nav-link="sobre-mi">Sobre mí</button>
           </li>
-
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
+            <button class="navbar-link" data-nav-link="curriculum">Currículum</button>
           </li>
-
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
+            <button class="navbar-link" data-nav-link="proyectos">Proyectos</button>
           </li>
-
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Blog</button>
+            <button class="navbar-link" data-nav-link="apuntes">Apuntes</button>
           </li>
-
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
+            <button class="navbar-link" data-nav-link="contacto">Contacto</button>
           </li>
-
         </ul>
-
       </nav>
 
 
+      <!-- #SOBRE MÍ -->
 
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
+      <article class="about  active" data-page="sobre-mi">
 
         <header>
-          <h2 class="h2 article-title">About me</h2>
+          <span class="eyebrow">01 · Perfil</span>
+          <h2 class="h2 article-title">Diseño visual, <em>desarrollo web</em></h2>
         </header>
 
         <section class="about-text">
           <p>
-            I'm Creative Director and UI/UX Designer from Sydney, Australia, working in web development and print media.
-            I enjoy
-            turning complex problems into simple, beautiful and intuitive designs.
+            Estudio <strong>2.º de Desarrollo de Aplicaciones Web</strong> en Ilerna (Madrid) y soy Técnico Superior en
+            Diseño Gráfico. Mi recorrido une el diseño, el desarrollo web y años de trabajo de cara al público:
+            atención, coordinación y comunicación.
           </p>
-
           <p>
-            My job is to build your website so that it is functional and user-friendly but at the same time attractive.
-            Moreover, I
-            add personal touch to your product and make sure that is eye-catching and easy to use. My aim is to bring
-            across your
-            message and identity in the most creative way. I created web design for many famous brand companies.
+            Me interesa que lo que hago funcione y que además transmita algo. La Pulpería, mi tienda en PHP, se
+            parece a los afiches de la calle y no a un catálogo blanco; este portfolio usa mi guía de estilos de
+            celeste, blanco y sol.
+          </p>
+          <p class="about-deploy">
+            <ion-icon name="server-outline"></ion-icon>
+            <span>Esta web está clonada desde GitHub y servida con <strong>nginx</strong> en un Ubuntu Server dentro de
+            VirtualBox, como entrega de Despliegue de Aplicaciones Web.</span>
           </p>
         </section>
 
 
-        <!--
-          - service
-        -->
+        <!-- servicios -->
 
         <section class="service">
 
-          <h3 class="h3 service-title">What i'm doing</h3>
+          <h3 class="h3 service-title">Qué hago</h3>
 
           <ul class="service-list">
 
             <li class="service-item">
-
               <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
+                <ion-icon name="code-slash-outline"></ion-icon>
               </div>
-
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web design</h4>
-
+                <h4 class="h4 service-item-title">Front-end</h4>
                 <p class="service-item-text">
-                  The most modern and high-quality design made at a professional level.
+                  HTML, CSS y JavaScript: validación de formularios, sessionStorage y localStorage, Vite.
                 </p>
               </div>
-
             </li>
 
             <li class="service-item">
-
               <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+                <ion-icon name="server-outline"></ion-icon>
               </div>
-
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web development</h4>
-
+                <h4 class="h4 service-item-title">Back-end</h4>
                 <p class="service-item-text">
-                  High-quality development of sites at the professional level.
+                  PHP con sesiones, cookies y MySQL. Java con Spring Boot y Thymeleaf. Scripts en Python.
                 </p>
               </div>
-
             </li>
 
             <li class="service-item">
-
               <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
+                <ion-icon name="color-palette-outline"></ion-icon>
               </div>
-
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Mobile apps</h4>
-
+                <h4 class="h4 service-item-title">Diseño</h4>
                 <p class="service-item-text">
-                  Professional development of applications for iOS and Android.
+                  Identidades visuales, guías de estilo y prototipos en Figma. Photoshop y Premiere.
                 </p>
               </div>
-
             </li>
 
             <li class="service-item">
-
               <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
+                <ion-icon name="git-branch-outline"></ion-icon>
               </div>
-
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Photography</h4>
-
+                <h4 class="h4 service-item-title">Despliegue</h4>
                 <p class="service-item-text">
-                  I make high-quality photos of any category at a professional level.
+                  Git y GitHub, Linux y nginx: de un repositorio a una web funcionando en un servidor.
                 </p>
               </div>
-
             </li>
 
           </ul>
@@ -304,101 +230,79 @@
         </section>
 
 
-        <!--
-          - testimonials
-        -->
+        <!-- notas de proyecto (sacadas de mis README) -->
 
         <section class="testimonials">
 
-          <h3 class="h3 testimonials-title">Testimonials</h3>
+          <h3 class="h3 testimonials-title">Notas de proyecto</h3>
+          <p class="testimonials-caption">En mis palabras, sacado de los README de cada repo. Tocá una para leerla entera.</p>
 
           <ul class="testimonials-list has-scrollbar">
 
             <li class="testimonials-item">
               <div class="content-card" data-testimonials-item>
-
                 <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
+                  <img src="./assets/images/notas/yerbas.jpg" alt="La Pulpería" width="60" data-testimonials-avatar>
                 </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Daniel lewis</h4>
-
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>La Pulpería</h4>
+                <time class="note-date" data-testimonials-date datetime="2026-11">Noviembre 2026</time>
                 <div class="testimonials-text" data-testimonials-text>
                   <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
+                    La tienda no se parece a las webs del rubro, que suelen ser blancas y de catálogo. Se parece a la
+                    calle: a los afiches pegados en las paredes, a las chapas pintadas de La Boca y al almacén de
+                    barrio. Cada color, cada letra y cada pieza tiene un origen.
                   </p>
                 </div>
-
               </div>
             </li>
 
             <li class="testimonials-item">
               <div class="content-card" data-testimonials-item>
-
                 <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-2.png" alt="Jessica miller" width="60" data-testimonials-avatar>
+                  <img src="./assets/images/notas/tienda.jpg" alt="Tienda de Yerbas" width="60" data-testimonials-avatar>
                 </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Jessica miller</h4>
-
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Tienda de Yerbas</h4>
+                <time class="note-date" data-testimonials-date datetime="2026-10">Octubre 2026</time>
                 <div class="testimonials-text" data-testimonials-text>
                   <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
+                    Login con 3 usuarios de prueba, catálogo de yerbas sacado de <code>data/productos.json</code>,
+                    carrito en el sessionStorage e inventario en el localStorage que se actualiza entre pestañas.
                   </p>
                 </div>
-
               </div>
             </li>
 
             <li class="testimonials-item">
               <div class="content-card" data-testimonials-item>
-
                 <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-3.png" alt="Emily evans" width="60" data-testimonials-avatar>
+                  <img src="./assets/images/notas/lothar.jpg" alt="Lothar Courses" width="60" data-testimonials-avatar>
                 </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Emily evans</h4>
-
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Lothar Courses</h4>
+                <time class="note-date" data-testimonials-date datetime="2026-04">Abril 2026</time>
                 <div class="testimonials-text" data-testimonials-text>
                   <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
+                    Una plataforma donde instructores pueden vender cursos y alumnos pueden aprenderlos. Sin
+                    complicaciones técnicas. Tiene tres tipos de usuario: alumnos (compran y aprenden), instructores
+                    (crean y venden) y admins (controlan todo).
                   </p>
                 </div>
-
               </div>
             </li>
 
             <li class="testimonials-item">
               <div class="content-card" data-testimonials-item>
-
                 <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-4.png" alt="Henry william" width="60" data-testimonials-avatar>
+                  <img src="./assets/images/notas/tickets.jpg" alt="ExamenTickets" width="60" data-testimonials-avatar>
                 </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Henry william</h4>
-
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>ExamenTickets</h4>
+                <time class="note-date" data-testimonials-date datetime="2026-11">Noviembre 2026</time>
                 <div class="testimonials-text" data-testimonials-text>
                   <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
+                    Un script que lee los 20 tickets de un supermercado (<code>.txt</code>) y genera los
+                    <code>INSERT</code> para la base <code>tickets_db</code>, sin repetir empleados ni productos y
+                    descartando los tickets con datos mal.
                   </p>
                 </div>
-
               </div>
             </li>
 
@@ -407,9 +311,7 @@
         </section>
 
 
-        <!--
-          - testimonials modal
-        -->
+        <!-- modal de notas -->
 
         <div class="modal-container" data-modal-container>
 
@@ -417,34 +319,21 @@
 
           <section class="testimonials-modal">
 
-            <button class="modal-close-btn" data-modal-close-btn>
+            <button class="modal-close-btn" data-modal-close-btn aria-label="Cerrar">
               <ion-icon name="close-outline"></ion-icon>
             </button>
 
             <div class="modal-img-wrapper">
               <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
+                <img src="./assets/images/notas/yerbas.jpg" alt="" width="80" data-modal-img>
               </figure>
-
-              <img src="./assets/images/icon-quote.svg" alt="quote icon">
+              <ion-icon name="document-text-outline" class="modal-doc-icon"></ion-icon>
             </div>
 
             <div class="modal-content">
-
-              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
-
-              <time datetime="2021-06-14">14 June, 2021</time>
-
-              <div data-modal-text>
-                <p>
-                  Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                  lot of experience
-                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                  consectetur adipiscing
-                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                </p>
-              </div>
-
+              <h4 class="h3 modal-title" data-modal-title>La Pulpería</h4>
+              <time data-modal-date>Noviembre 2026</time>
+              <div data-modal-text></div>
             </div>
 
           </section>
@@ -452,52 +341,23 @@
         </div>
 
 
-        <!--
-          - clients
-        -->
+        <!-- herramientas -->
 
-        <section class="clients">
+        <section class="clients tools">
 
-          <h3 class="h3 clients-title">Clients</h3>
+          <h3 class="h3 clients-title">Herramientas</h3>
 
           <ul class="clients-list has-scrollbar">
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-1-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-2-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-3-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-4-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-5-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-6-color.png" alt="client logo">
-              </a>
-            </li>
-
+            <li class="clients-item"><span class="tool"><ion-icon name="logo-html5"></ion-icon>HTML5</span></li>
+            <li class="clients-item"><span class="tool"><ion-icon name="logo-css3"></ion-icon>CSS3</span></li>
+            <li class="clients-item"><span class="tool"><ion-icon name="logo-javascript"></ion-icon>JavaScript</span></li>
+            <li class="clients-item"><span class="tool"><ion-icon name="code-outline"></ion-icon>PHP</span></li>
+            <li class="clients-item"><span class="tool"><ion-icon name="cafe-outline"></ion-icon>Java · Spring</span></li>
+            <li class="clients-item"><span class="tool"><ion-icon name="logo-python"></ion-icon>Python</span></li>
+            <li class="clients-item"><span class="tool"><ion-icon name="server-outline"></ion-icon>MySQL</span></li>
+            <li class="clients-item"><span class="tool"><ion-icon name="logo-github"></ion-icon>Git · GitHub</span></li>
+            <li class="clients-item"><span class="tool"><ion-icon name="logo-figma"></ion-icon>Figma</span></li>
+            <li class="clients-item"><span class="tool"><ion-icon name="terminal-outline"></ion-icon>Linux · nginx</span></li>
           </ul>
 
         </section>
@@ -505,17 +365,13 @@
       </article>
 
 
+      <!-- #CURRÍCULUM -->
 
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
+      <article class="resume" data-page="curriculum">
 
         <header>
-          <h2 class="h2 article-title">Resume</h2>
+          <span class="eyebrow">02 · Trayectoria</span>
+          <h2 class="h2 article-title">Currículum</h2>
         </header>
 
         <section class="timeline">
@@ -524,51 +380,30 @@
             <div class="icon-box">
               <ion-icon name="book-outline"></ion-icon>
             </div>
-
-            <h3 class="h3">Education</h3>
+            <h3 class="h3">Formación</h3>
           </div>
 
           <ol class="timeline-list">
 
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">University school of the arts</h4>
-
-              <span>2007 — 2008</span>
-
+            <li class="timeline-item current">
+              <h4 class="h4 timeline-item-title">Desarrollo de Aplicaciones Web</h4>
+              <span>2025 — Actualidad</span>
               <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
+                Grado Superior · Ilerna, Madrid. Cliente con JavaScript, servidor con PHP, interfaces, Python,
+                inglés técnico y despliegue.
               </p>
-
             </li>
 
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">New york academy of art</h4>
-
-              <span>2006 — 2007</span>
-
-              <p class="timeline-text">
-                Ratione voluptatem sequi nesciunt, facere quisquams facere menda ossimus, omnis voluptas assumenda est
-                omnis..
-              </p>
-
+              <h4 class="h4 timeline-item-title">Diseño Gráfico</h4>
+              <span>2021 — 2023</span>
+              <p class="timeline-text">Técnico Superior · Lino Enea Spilimbergo.</p>
             </li>
 
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">High school of art and design</h4>
-
-              <span>2002 — 2004</span>
-
-              <p class="timeline-text">
-                Duis aute irure dolor in reprehenderit in voluptate, quila voluptas mag odit aut fugit, sed consequuntur
-                magni dolores
-                eos.
-              </p>
-
+              <h4 class="h4 timeline-item-title">Artes Visuales</h4>
+              <span>2009 — 2020</span>
+              <p class="timeline-text">Bachillerato · Instituto Jesús María.</p>
             </li>
 
           </ol>
@@ -579,54 +414,47 @@
 
           <div class="title-wrapper">
             <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
+              <ion-icon name="briefcase-outline"></ion-icon>
             </div>
-
-            <h3 class="h3">Experience</h3>
+            <h3 class="h3">Experiencia</h3>
           </div>
 
           <ol class="timeline-list">
 
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Creative director</h4>
-
-              <span>2015 — Present</span>
-
-              <p class="timeline-text">
-                Nemo enim ipsam voluptatem blanditiis praesentium voluptum delenit atque corrupti, quos dolores et qvuas
-                molestias
-                exceptur.
-              </p>
-
+            <li class="timeline-item current">
+              <h4 class="h4 timeline-item-title">Prácticas de Desarrollo Web</h4>
+              <span>2026</span>
+              <p class="timeline-text">Guadalweb · Madrid. HTML, CSS y JavaScript.</p>
             </li>
 
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Art director</h4>
-
-              <span>2013 — 2015</span>
-
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
-
+              <h4 class="h4 timeline-item-title">Coordinador de Vuelo y Operaciones en Tierra</h4>
+              <span>2026 — Actualidad</span>
+              <p class="timeline-text">Azul Handling · Madrid.</p>
             </li>
 
             <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Segundo Cocinero</h4>
+              <span>2025 — Actualidad</span>
+              <p class="timeline-text">La Torino · Madrid.</p>
+            </li>
 
-              <h4 class="h4 timeline-item-title">Web designer</h4>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Staff de Hotel</h4>
+              <span>2024 — 2025</span>
+              <p class="timeline-text">Brander Lodge.</p>
+            </li>
 
-              <span>2010 — 2013</span>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Asesor de Ventas / Backoffice</h4>
+              <span>2022 — 2024</span>
+              <p class="timeline-text">Claro.</p>
+            </li>
 
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
-
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Editor, Diseñador Gráfico y Community Manager</h4>
+              <span>2019 — 2025</span>
+              <p class="timeline-text">Diseño y comunicación.</p>
             </li>
 
           </ol>
@@ -635,60 +463,38 @@
 
         <section class="skill">
 
-          <h3 class="h3 skills-title">My skills</h3>
+          <h3 class="h3 skills-title">Idiomas</h3>
 
           <ul class="skills-list content-card">
 
             <li class="skills-item">
-
               <div class="title-wrapper">
-                <h5 class="h5">Web design</h5>
-                <data value="80">80%</data>
+                <h5 class="h5">Español</h5>
+                <data value="100">Nativo</data>
               </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 100%;"></div>
+              </div>
+            </li>
 
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Inglés</h5>
+                <data value="80">Avanzado</data>
+              </div>
               <div class="skill-progress-bg">
                 <div class="skill-progress-fill" style="width: 80%;"></div>
               </div>
-
             </li>
 
             <li class="skills-item">
-
               <div class="title-wrapper">
-                <h5 class="h5">Graphic design</h5>
-                <data value="70">70%</data>
+                <h5 class="h5">Portugués</h5>
+                <data value="55">Medio</data>
               </div>
-
               <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
+                <div class="skill-progress-fill" style="width: 55%;"></div>
               </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Branding</h5>
-                <data value="90">90%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">WordPress</h5>
-                <data value="50">50%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 50%;"></div>
-              </div>
-
             </li>
 
           </ul>
@@ -698,236 +504,137 @@
       </article>
 
 
+      <!-- #PROYECTOS -->
 
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
+      <article class="portfolio" data-page="proyectos">
 
         <header>
-          <h2 class="h2 article-title">Portfolio</h2>
+          <span class="eyebrow">03 · Trabajo</span>
+          <h2 class="h2 article-title">Proyectos</h2>
         </header>
 
         <section class="projects">
 
           <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web design</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Applications</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web development</button>
-            </li>
-
+            <li class="filter-item"><button class="active" data-filter-btn>Todos</button></li>
+            <li class="filter-item"><button data-filter-btn>Front-end</button></li>
+            <li class="filter-item"><button data-filter-btn>Back-end</button></li>
+            <li class="filter-item"><button data-filter-btn>Diseño</button></li>
           </ul>
 
           <div class="filter-select-box">
-
             <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
+              <div class="select-value" data-selecct-value>Elegir categoría</div>
               <div class="select-icon">
                 <ion-icon name="chevron-down"></ion-icon>
               </div>
-
             </button>
-
             <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web design</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Applications</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web development</button>
-              </li>
-
+              <li class="select-item"><button data-select-item>Todos</button></li>
+              <li class="select-item"><button data-select-item>Front-end</button></li>
+              <li class="select-item"><button data-select-item>Back-end</button></li>
+              <li class="select-item"><button data-select-item>Diseño</button></li>
             </ul>
-
           </div>
 
           <ul class="project-list">
 
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
+            <li class="project-item  active" data-filter-item data-category="back-end">
+              <a href="https://github.com/martinete14/daw2/tree/main/WEBSERVICIO/ExamenTienda" target="_blank" rel="noopener">
                 <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/proyectos/la-pulperia.jpg" alt="Prototipo de La Pulpería en Figma" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">Finance</h3>
-
-                <p class="project-category">Web development</p>
-
+                <h3 class="project-title">La Pulpería</h3>
+                <p class="project-category">PHP con clases · MySQL · GSAP</p>
               </a>
             </li>
 
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
+            <li class="project-item  active" data-filter-item data-category="back-end">
+              <a href="https://github.com/martinete14/PROYECTO-TRANSVERSAL-FINAL" target="_blank" rel="noopener">
                 <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/proyectos/lothar-courses.jpg" alt="Lothar Courses" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">Orizon</h3>
-
-                <p class="project-category">Web development</p>
-
+                <h3 class="project-title">Lothar Courses</h3>
+                <p class="project-category">Spring Boot · Thymeleaf · MySQL</p>
               </a>
             </li>
 
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
+            <li class="project-item  active" data-filter-item data-category="front-end">
+              <a href="https://github.com/martinete14/daw2/tree/main/WEBCLIENTE/TiendaYerbas" target="_blank" rel="noopener">
                 <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/proyectos/tienda-yerbas.jpg" alt="Tienda de Yerbas" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">Fundo</h3>
-
-                <p class="project-category">Web design</p>
-
+                <h3 class="project-title">Tienda de Yerbas</h3>
+                <p class="project-category">JavaScript · sessionStorage · localStorage</p>
               </a>
             </li>
 
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
+            <li class="project-item  active" data-filter-item data-category="front-end">
+              <a href="https://github.com/martinete14/lotharhub" target="_blank" rel="noopener">
                 <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-4.png" alt="brawlhalla" loading="lazy">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/proyectos/lothar-hub.jpg" alt="Lothar Hub" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">Brawlhalla</h3>
-
-                <p class="project-category">Applications</p>
-
+                <h3 class="project-title">Lothar Hub</h3>
+                <p class="project-category">HTML · CSS Grid · JavaScript</p>
               </a>
             </li>
 
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
+            <li class="project-item  active" data-filter-item data-category="front-end">
+              <a href="https://github.com/martinete14/daw2/tree/main/INGLES_TECNICO/SuperSearch" target="_blank" rel="noopener">
                 <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/proyectos/supersearch.jpg" alt="SuperSearch" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">DSM.</h3>
-
-                <p class="project-category">Web design</p>
-
+                <h3 class="project-title">SuperSearch</h3>
+                <p class="project-category">Prototipo · Inglés técnico</p>
               </a>
             </li>
 
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
+            <li class="project-item  active" data-filter-item data-category="diseño">
+              <a href="https://github.com/martinete14/daw2/tree/main/INTERFAZ/Tp2" target="_blank" rel="noopener">
                 <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/proyectos/guia-estilos.jpg" alt="Guía de estilos y portfolio" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">MetaSpark</h3>
-
-                <p class="project-category">Web design</p>
-
+                <h3 class="project-title">Guía de estilos</h3>
+                <p class="project-category">Diseño de interfaces</p>
               </a>
             </li>
 
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
+            <li class="project-item  active" data-filter-item data-category="diseño">
+              <a href="https://github.com/martinete14/daw2/tree/main/IPE/NochedePresentaciones" target="_blank" rel="noopener">
                 <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-7.png" alt="summary" loading="lazy">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/proyectos/noche-presentaciones.jpg" alt="Noche de Presentaciones" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">Summary</h3>
-
-                <p class="project-category">Web development</p>
-
+                <h3 class="project-title">Noche de Presentaciones</h3>
+                <p class="project-category">Web editorial · IPE</p>
               </a>
             </li>
 
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
+            <li class="project-item  active" data-filter-item data-category="front-end">
+              <a href="https://github.com/martinete14/daw2/tree/main/WEBCLIENTE/ValidacionDeFormularios" target="_blank" rel="noopener">
                 <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/proyectos/formulario-gimnasio.jpg" alt="Formulario de inscripción al gimnasio" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">Task Manager</h3>
-
-                <p class="project-category">Applications</p>
-
+                <h3 class="project-title">Inscripción al gimnasio</h3>
+                <p class="project-category">Validación HTML + JavaScript</p>
               </a>
             </li>
 
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
+            <li class="project-item  active" data-filter-item data-category="back-end">
+              <a href="https://github.com/martinete14/daw2/tree/main/PYTHON/ExamenTickets" target="_blank" rel="noopener">
                 <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-9.png" alt="arrival" loading="lazy">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/proyectos/examen-tickets.jpg" alt="Diagrama de la base tickets_db" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">Arrival</h3>
-
-                <p class="project-category">Web development</p>
-
+                <h3 class="project-title">ExamenTickets</h3>
+                <p class="project-category">Python · SQL</p>
               </a>
             </li>
 
@@ -938,17 +645,13 @@
       </article>
 
 
+      <!-- #APUNTES -->
 
-
-
-      <!--
-        - #BLOG
-      -->
-
-      <article class="blog" data-page="blog">
+      <article class="blog" data-page="apuntes">
 
         <header>
-          <h2 class="h2 article-title">Blog</h2>
+          <span class="eyebrow">04 · Bitácora</span>
+          <h2 class="h2 article-title">Apuntes</h2>
         </header>
 
         <section class="blog-posts">
@@ -956,170 +659,116 @@
           <ul class="blog-posts-list">
 
             <li class="blog-post-item">
-              <a href="#">
-
+              <a href="https://github.com/martinete14/daw2/tree/main/DESPLIEGUE" target="_blank" rel="noopener">
                 <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-1.jpg" alt="Design conferences in 2022" loading="lazy">
+                  <img src="./assets/images/apuntes/despliegue-nginx.jpg" alt="Dos webs en nginx" loading="lazy">
                 </figure>
-
                 <div class="blog-content">
-
                   <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
+                    <p class="blog-category">Despliegue</p>
                     <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
+                    <time datetime="2026-11-27">27 nov 2026</time>
                   </div>
-
-                  <h3 class="h3 blog-item-title">Design conferences in 2022</h3>
-
+                  <h3 class="h3 blog-item-title">Dos webs en nginx con Ubuntu Server</h3>
                   <p class="blog-text">
-                    Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
+                    VirtualBox, reenvío de puertos, nginx con una location por web y el clonado desde GitHub.
                   </p>
-
                 </div>
-
               </a>
             </li>
 
             <li class="blog-post-item">
-              <a href="#">
-
+              <a href="https://github.com/martinete14/daw2/blob/main/WEBSERVICIO/ExamenTienda/Memoria_LaPulperia.md" target="_blank" rel="noopener">
                 <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-2.jpg" alt="Best fonts every designer" loading="lazy">
+                  <img src="./assets/images/apuntes/memoria-pulperia.jpg" alt="Memoria de La Pulpería" loading="lazy">
                 </figure>
-
                 <div class="blog-content">
-
                   <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
+                    <p class="blog-category">Servidor</p>
                     <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
+                    <time datetime="2026-11-16">16 nov 2026</time>
                   </div>
-
-                  <h3 class="h3 blog-item-title">Best fonts every designer</h3>
-
+                  <h3 class="h3 blog-item-title">Memoria de La Pulpería</h3>
                   <p class="blog-text">
-                    Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
+                    La ERS, el diagrama entidad-relación y de dónde sale la identidad visual de la tienda.
                   </p>
-
                 </div>
-
               </a>
             </li>
 
             <li class="blog-post-item">
-              <a href="#">
-
+              <a href="https://github.com/martinete14/daw2/blob/main/WEBCLIENTE/ValidacionDeFormularios-Simple/Defensa_ValidacionFormularios.pdf" target="_blank" rel="noopener">
                 <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-3.jpg" alt="Design digest #80" loading="lazy">
+                  <img src="./assets/images/apuntes/defensa-formularios.jpg" alt="Defensa de validación de formularios" loading="lazy">
                 </figure>
-
                 <div class="blog-content">
-
                   <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
+                    <p class="blog-category">Cliente</p>
                     <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
+                    <time datetime="2026-11-24">24 nov 2026</time>
                   </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #80</h3>
-
+                  <h3 class="h3 blog-item-title">Defensa: validación de formularios</h3>
                   <p class="blog-text">
-                    Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
+                    Cada campo se valida al salir de él con un mensaje debajo, y al enviar se revisan todos.
                   </p>
-
                 </div>
-
               </a>
             </li>
 
             <li class="blog-post-item">
-              <a href="#">
-
+              <a href="https://github.com/martinete14/daw2/blob/main/PYTHON/ExamenTickets/Defensa_ExamenTickets.pdf" target="_blank" rel="noopener">
                 <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-4.jpg" alt="UI interactions of the week" loading="lazy">
+                  <img src="./assets/images/apuntes/defensa-tickets.jpg" alt="Defensa de ExamenTickets" loading="lazy">
                 </figure>
-
                 <div class="blog-content">
-
                   <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
+                    <p class="blog-category">Python</p>
                     <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
+                    <time datetime="2026-11-24">24 nov 2026</time>
                   </div>
-
-                  <h3 class="h3 blog-item-title">UI interactions of the week</h3>
-
+                  <h3 class="h3 blog-item-title">Defensa: ExamenTickets</h3>
                   <p class="blog-text">
-                    Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
+                    Cómo funciona el script, el log de auditoría y qué contestar si me preguntan.
                   </p>
-
                 </div>
-
               </a>
             </li>
 
             <li class="blog-post-item">
-              <a href="#">
-
+              <a href="https://github.com/martinete14/daw2/blob/main/WEBSERVICIO/APUNTES_TEMA3.md" target="_blank" rel="noopener">
                 <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-5.jpg" alt="The forgotten art of spacing" loading="lazy">
+                  <img src="./assets/images/apuntes/apuntes-tema3.jpg" alt="Apuntes del tema 3" loading="lazy">
                 </figure>
-
                 <div class="blog-content">
-
                   <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
+                    <p class="blog-category">Servidor</p>
                     <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
+                    <time datetime="2026-10-29">29 oct 2026</time>
                   </div>
-
-                  <h3 class="h3 blog-item-title">The forgotten art of spacing</h3>
-
+                  <h3 class="h3 blog-item-title">Apuntes de PHP · tema 3</h3>
                   <p class="blog-text">
-                    Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    Login con sesiones, cookies, la base de datos <code>empresa</code> y la sección 3.8 de ficheros.
                   </p>
-
                 </div>
-
               </a>
             </li>
 
             <li class="blog-post-item">
-              <a href="#">
-
+              <a href="https://github.com/martinete14/daw2/blob/main/WEBSERVICIO/APUNTES_TEMA2.md" target="_blank" rel="noopener">
                 <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-6.jpg" alt="Design digest #79" loading="lazy">
+                  <img src="./assets/images/apuntes/apuntes-tema2.jpg" alt="Apuntes del tema 2" loading="lazy">
                 </figure>
-
                 <div class="blog-content">
-
                   <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
+                    <p class="blog-category">Servidor</p>
                     <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
+                    <time datetime="2026-10-29">29 oct 2026</time>
                   </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #79</h3>
-
+                  <h3 class="h3 blog-item-title">Apuntes de PHP · tema 2</h3>
                   <p class="blog-text">
-                    Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
+                    Formularios que mandan los datos a PHP, funciones que devuelven arrays y el uso de include.
                   </p>
-
                 </div>
-
               </a>
             </li>
 
@@ -1130,71 +779,55 @@
       </article>
 
 
+      <!-- #CONTACTO -->
 
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
+      <article class="contact" data-page="contacto">
 
         <header>
-          <h2 class="h2 article-title">Contact</h2>
+          <span class="eyebrow">05 · ¿Hablamos?</span>
+          <h2 class="h2 article-title">Contacto</h2>
         </header>
 
         <section class="mapbox" data-mapbox>
           <figure>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d199666.5651251294!2d-121.58334177520186!3d38.56165006739519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809ac672b28397f9%3A0x921f6aaa74197fdb!2sSacramento%2C%20CA%2C%20USA!5e0!3m2!1sen!2sbd!4v1647608789441!5m2!1sen!2sbd"
-              width="400" height="300" loading="lazy"></iframe>
+            <iframe src="https://maps.google.com/maps?q=Madrid,%20Espa%C3%B1a&z=11&output=embed"
+              width="400" height="300" loading="lazy" title="Mapa de Madrid"></iframe>
           </figure>
         </section>
 
         <section class="contact-form">
 
-          <h3 class="h3 form-title">Contact Form</h3>
+          <h3 class="h3 form-title">Escribime</h3>
+          <p class="form-note">El formulario abre tu correo con el mensaje listo para enviar.</p>
 
           <form action="#" class="form" data-form>
-
             <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+              <input type="text" name="fullname" class="form-input" placeholder="Nombre" required data-form-input>
+              <input type="email" name="email" class="form-input" placeholder="Tu email" required data-form-input>
             </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
+            <textarea name="message" class="form-input" placeholder="Tu mensaje" required data-form-input></textarea>
             <button class="form-btn" type="submit" disabled data-form-btn>
               <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
+              <span>Enviar mensaje</span>
             </button>
-
           </form>
 
         </section>
 
       </article>
 
+      <footer class="credits">
+        <span>Martín Villagra Tejerina · 2026</span>
+        <span>Basado en <a href="https://github.com/codewithsadee/vcard-personal-portfolio" target="_blank" rel="noopener">vCard</a> de codewithsadee (MIT), adaptado y personalizado por mí.</span>
+      </footer>
+
     </div>
 
   </main>
 
-
-
-
-
-
-  <!--
-    - custom js link
-  -->
   <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <!-- ionicons servido desde el propio servidor -->
+  <script type="module" src="./assets/vendor/ionicons/ionicons.esm.js"></script>
 
 </body>
 

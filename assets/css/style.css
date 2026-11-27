@@ -4,7 +4,8 @@
 
 
 /**
- * copyright 2022 @codewithsadee
+ * copyright 2022 @codewithsadee (MIT)
+ * colores y tipografía adaptados por Martín Villagra, 2026
  */
 
 
@@ -18,63 +19,68 @@
 :root {
 
   /**
-   * colors
+   * colors · paleta de la guía de estilos de Martín
+   * navy #12324a · celeste #74acdf · sol #f6b40e · niebla #c9dcef
    */
 
   /* gradient */
 
   --bg-gradient-onyx: linear-gradient(
-    to bottom right, 
-    hsl(240, 1%, 25%) 3%, 
-    hsl(0, 0%, 19%) 97%
+    to bottom right,
+    hsl(205, 45%, 22%) 3%,
+    hsl(205, 55%, 15%) 97%
   );
   --bg-gradient-jet: linear-gradient(
-    to bottom right, 
-    hsla(240, 1%, 18%, 0.251) 0%, 
-    hsla(240, 2%, 11%, 0) 100%
-  ), hsl(240, 2%, 13%);
+    to bottom right,
+    hsla(205, 45%, 22%, 0.4) 0%,
+    hsla(205, 55%, 12%, 0) 100%
+  ), hsl(205, 58%, 12%);
   --bg-gradient-yellow-1: linear-gradient(
-    to bottom right, 
-    hsl(45, 100%, 71%) 0%, 
-    hsla(36, 100%, 69%, 0) 50%
+    to bottom right,
+    hsl(43, 93%, 51%) 0%,
+    hsla(43, 93%, 51%, 0) 50%
   );
   --bg-gradient-yellow-2: linear-gradient(
-    135deg, 
-    hsla(45, 100%, 71%, 0.251) 0%, 
-    hsla(35, 100%, 68%, 0) 59.86%
-  ), hsl(240, 2%, 13%);
+    135deg,
+    hsla(43, 93%, 51%, 0.25) 0%,
+    hsla(209, 61%, 66%, 0) 59.86%
+  ), hsl(205, 58%, 12%);
   --border-gradient-onyx: linear-gradient(
-    to bottom right, 
-    hsl(0, 0%, 25%) 0%, 
-    hsla(0, 0%, 25%, 0) 50%
+    to bottom right,
+    hsl(205, 40%, 30%) 0%,
+    hsla(205, 40%, 30%, 0) 50%
   );
   --text-gradient-yellow: linear-gradient(
-    to right, 
-    hsl(45, 100%, 72%), 
-    hsl(35, 100%, 68%)
+    to right,
+    #f6b40e,
+    #ffcf4d
   );
 
   /* solid */
 
-  --jet: hsl(0, 0%, 22%);
-  --onyx: hsl(240, 1%, 17%);
-  --eerie-black-1: hsl(240, 2%, 13%);
-  --eerie-black-2: hsl(240, 2%, 12%);
-  --smoky-black: hsl(0, 0%, 7%);
+  --jet: hsl(205, 40%, 24%);
+  --onyx: hsl(205, 50%, 17%);
+  --eerie-black-1: hsl(205, 58%, 12%);
+  --eerie-black-2: hsl(205, 60%, 10%);
+  --smoky-black: hsl(205, 70%, 6%);
   --white-1: hsl(0, 0%, 100%);
-  --white-2: hsl(0, 0%, 98%);
-  --orange-yellow-crayola: hsl(45, 100%, 72%);
-  --vegas-gold: hsl(45, 54%, 58%);
-  --light-gray: hsl(0, 0%, 84%);
-  --light-gray-70: hsla(0, 0%, 84%, 0.7);
-  --bittersweet-shimmer: hsl(0, 43%, 51%);
+  --white-2: hsl(210, 60%, 97%);
+  --orange-yellow-crayola: #f6b40e;
+  --vegas-gold: #74acdf;
+  --light-gray: hsl(210, 45%, 86%);
+  --light-gray-70: hsla(210, 45%, 86%, 0.72);
+  --bittersweet-shimmer: hsl(8, 72%, 42%);
+  --sky: #74acdf;
+  --sun: #f6b40e;
+  --navy: #12324a;
 
   /**
-   * typography
+   * typography · Manrope para texto, Lora para títulos
    */
 
   /* font-family */
-  --ff-poppins: 'Poppins', sans-serif;
+  --ff-poppins: 'Manrope', system-ui, sans-serif;
+  --ff-serif: 'Lora', Georgia, serif;
 
   /* font-size */
   --fs-1: 24px;
@@ -95,12 +101,12 @@
   /**
    * shadow
    */
-  
-  --shadow-1: -4px 8px 24px hsla(0, 0%, 0%, 0.25);
-  --shadow-2: 0 16px 30px hsla(0, 0%, 0%, 0.25);
-  --shadow-3: 0 16px 40px hsla(0, 0%, 0%, 0.25);
-  --shadow-4: 0 25px 50px hsla(0, 0%, 0%, 0.15);
-  --shadow-5: 0 24px 80px hsla(0, 0%, 0%, 0.25);
+
+  --shadow-1: -4px 8px 24px hsla(205, 80%, 3%, 0.35);
+  --shadow-2: 0 16px 30px hsla(205, 80%, 3%, 0.35);
+  --shadow-3: 0 16px 40px hsla(205, 80%, 3%, 0.35);
+  --shadow-4: 0 25px 50px hsla(205, 80%, 3%, 0.25);
+  --shadow-5: 0 24px 80px hsla(205, 80%, 3%, 0.35);
 
   /**
    * transition
